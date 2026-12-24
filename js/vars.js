@@ -103,7 +103,6 @@ var loadBarFade = 0.025;
 var loadedAssets = 0;
 const TOTAL_ASSETS = TOTAL_IMAGES + TOTAL_SOUNDS;
 
-var FSOn = false;
 var canvasWidth = 800;
 var canvasHeight = 600;
 var level = 1;

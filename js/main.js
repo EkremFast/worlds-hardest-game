@@ -74,7 +74,6 @@ function draw() {
   if (!mobile) {
     mobileControls();
   }
-  drawFullscreenButton();
   drawBorder();
 
   // debug
@@ -99,51 +98,4 @@ function measure() {
 
     calcOffset();
   }
-}
-
-function goFullScreen() {
-  var element = document.documentElement;
-  if (element.requestFullscreen) element.requestFullscreen();
-  else if (element.webkitRequestFullscreen) element.webkitRequestFullscreen();
-  else if (element.mozRequestFullScreen) element.mozRequestFullScreen();
-  else if (element.msRequestFullscreen) element.msRequestFullscreen();
-
-  FSOn = true;
-  measure();
-}
-
-function exitFullScreen() {
-  if (document.exitFullscreen) document.exitFullscreen();
-  else if (document.webkitExitFullscreen) document.webkitExitFullscreen();
-  else if (document.mozCancelFullScreen) document.mozCancelFullScreen();
-  else if (document.msExitFullscreen) document.msExitFullscreen();
-
-  FSOn = false;
-  measure();
-}
-
-document.addEventListener("fullscreenchange", function () {
-  FSOn = !!(document.fullscreenElement || document.webkitFullscreenElement || document.mozFullScreenElement);
-  measure();
-});
-
-function drawFullscreenButton() {
-  /*
-	canvas.fillStyle = "white";
-	canvas.font = cwh(30) + "px Arial";
-	canvas.textAlign = "center";
-	if (FSOn)
-		canvas.fillText("EXIT FULLSCREEN", cwh(CANVAS_WIDTH / 2) + os.x, cwh(CANVAS_HEIGHT - BAR_HEIGHT / 2 + BAR_TEXT_FIX) + os.y);
-	else
-		canvas.fillText("GO FULLSCREEN",  cwh(CANVAS_WIDTH / 2) + os.x, cwh(CANVAS_HEIGHT - BAR_HEIGHT / 2 + BAR_TEXT_FIX) + os.y);
-		
-	// fix fullscreen cancelled bug
-	if(window.innerWidth == screen.width && window.innerHeight == screen.height) {
-		if (!FSOn)
-			FSOn = true;
-	} else {
-		if (FSOn)
-			FSOn = false;
-	}
-	*/
 }

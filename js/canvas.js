@@ -5,3 +5,4 @@ if (mobile) {
     var canvasElement = $("<canvas id='twhgCanvas' width='" + CANVAS_WIDTH + "' height='" + CANVAS_HEIGHT + "'></canvas>").get(0);
     var canvas = canvasElement.getContext("2d");
 }
+canvasElement.className = mobile ? "mobile" : "desktop";
