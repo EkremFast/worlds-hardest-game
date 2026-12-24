@@ -106,14 +106,12 @@ var buttons = [
   
   function clickButtons() {
     if (onButton("fs")) {
-      //playSFX(sfx_click);
-      //justClicked = true;
-      /*
+      playSFX(sfx_click);
+      justClicked = true;
           if (FSOn)
               exitFullScreen();
           else
               goFullScreen();
-          */
     } else if (onButton("pl_playGame")) {
       //playSFX(sfx_click);
       music.play();
