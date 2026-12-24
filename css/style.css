@@ -9,8 +9,20 @@ body {
 }
 
 canvas {
+  position: absolute;
+  top: 50%;
+  left: 50%;
   display: block;
+  transform: translate(-50%, -50%);
+  background-color: #000;
+}
+
+canvas.desktop {
+  width: min(100vw, 133.3333vh);
+  height: min(100vh, 75vw);
+}
+
+canvas.mobile {
   width: 100vw;
   height: 100vh;
-  background-color: #000;
 }
